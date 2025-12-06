@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini Image Studio",
+  "description": "A professional image generation dashboard using the Gemini 2.5 Flash Image model. Create stunning visuals from text prompts and view the Python code snippets for your creations.",
+  "requestFramePermissions": []
+}
